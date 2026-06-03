@@ -37,11 +37,13 @@ main {
 
 @media (min-width: 768px) {
   main {
+    display: grid;
     grid-template-columns: 2fr 1fr;
   }
 }
 
-section {
+section,
+.participant-info {
   background-color: white;
   padding: 20px;
   border-radius: 5px;
